@@ -2,7 +2,7 @@
 #define VERSION_H
 
 /* 是否为正式版 */
-#define IS_RELEASE_VERSION      ( 0 )
+#define IS_RELEASE_VERSION      ( 1 )
 
 /* 图标 */
 #define APP_NAME                "CetCryptoToolkit"
@@ -10,7 +10,7 @@
 
 /* 版本号定义 */
 #define VER_MAJOR               2       /* 主版本号 */
-#define VER_MINOR               6       /* 次版本号 */
+#define VER_MINOR               7       /* 次版本号 */
 #define VER_MICRO               0       /* 小版本号 */
 
 /* 正式版发布日期 
@@ -19,7 +19,7 @@
     CCTK100: CetCryptoToolkit 100
     G631: G(26年, A-20年)6(6月 A-10月 B-11月 C-12月)31(24日 31-6(月)=25)
 */
-#define RELEASE_DATE            "(3.0.18)(CXYQK5152.CCTK260.G832)" // "(2026-08-24)"
+#define RELEASE_DATE            "(3.0.18)(CXYQK5152.CCTK270.GA32)" // "(2026-10-22)"
 
 /* 补丁包号(月+日+序号) */
 #define PATCH_PACKET            "8281"
