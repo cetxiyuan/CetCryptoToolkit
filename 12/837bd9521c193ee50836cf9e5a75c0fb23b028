@@ -1,0 +1,14 @@
+CetCryptoToolkit/modules/certificatemanager/certificatemanager.cpp
+  h_3862d906f6c2ff 536-539,546-552
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "12837bd9521c193ee50836cf9e5a75c0fb23b028",
+  "prompts": {},
+  "humans": {
+    "h_3862d906f6c2ff": {
+      "author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
