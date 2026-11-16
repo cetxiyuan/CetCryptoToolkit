@@ -1,0 +1,16 @@
+.gitattributes
+  h_3862d906f6c2ff 1-42
+.gitignore
+  h_3862d906f6c2ff 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f6c3f59dfb9d6c3aee34aac783991333393f1b13",
+  "prompts": {},
+  "humans": {
+    "h_3862d906f6c2ff": {
+      "author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
