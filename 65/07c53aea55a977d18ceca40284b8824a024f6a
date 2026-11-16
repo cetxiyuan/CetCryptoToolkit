@@ -1,0 +1,31 @@
+CHANGELOG.md
+  s_3cf135a613cae6::t_e491d167c6d041 1-149
+CLAUDE.md
+  s_3cf135a613cae6::t_6c0b546e0f3404 1-78
+README.md
+  s_aff0ac79880e30::t_7761ab888ecd0d 3-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6507c53aea55a977d18ceca40284b8824a024f6a",
+  "prompts": {},
+  "sessions": {
+    "s_3cf135a613cae6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bc7f7d8e-7585-457c-a536-314ac5909409",
+        "model": "glm-5"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    },
+    "s_aff0ac79880e30": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a8cf896-0f63-4ce7-adfc-f516f9ddf1fa",
+        "model": "unknown"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
