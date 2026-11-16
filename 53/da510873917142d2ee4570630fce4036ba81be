@@ -1,0 +1,28 @@
+docs/国密算法使用说明.html
+  s_285a9d08d2d4e3::t_87e2524e65420a 1-300
+docs/软件架构和功能模块说明.html
+  s_285a9d08d2d4e3::t_42c4b9eb005352 1-299,303-336
+  s_285a9d08d2d4e3::t_38d889aba0a583 300-302
+docs/API参考手册.html
+  s_285a9d08d2d4e3::t_d1330f627125c0 1-334
+docs/开发环境搭建指南.html
+  s_285a9d08d2d4e3::t_2f7ac5f61d6606 1-277
+docs/证书管理操作手册.html
+  s_285a9d08d2d4e3::t_21106b949739d8 1-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "53da510873917142d2ee4570630fce4036ba81be",
+  "prompts": {},
+  "sessions": {
+    "s_285a9d08d2d4e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79f9bc72-b3fd-49db-9f63-f3c0a0ddad50",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
