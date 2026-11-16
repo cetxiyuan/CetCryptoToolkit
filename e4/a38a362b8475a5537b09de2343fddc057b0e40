@@ -1,0 +1,29 @@
+CetCryptoToolkit-Release/LICENSE/license
+  s_2bb3511cdc8f90::t_1f782c667bce52 1-3
+CetCryptoToolkit/version.h
+  s_1b6aa5f96623ae::t_311f3df920ca09 12,14,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e4a38a362b8475a5537b09de2343fddc057b0e40",
+  "prompts": {},
+  "sessions": {
+    "s_1b6aa5f96623ae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1ce4b9a7-965d-4985-90cf-303c341b9a6f",
+        "model": "unknown"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    },
+    "s_2bb3511cdc8f90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b3469073-692a-45e5-8abb-891604552eb1",
+        "model": "deepseek-v4-1-flash-260910"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
