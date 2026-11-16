@@ -1,0 +1,29 @@
+CetCryptoToolkit/mainwindow/mainwindow.cpp
+  s_b6d28002f7cca6::t_d6c78fca681e60 249
+CetCryptoToolkit/version.h
+  s_1b6aa5f96623ae::t_088ba338c8b4e2 5,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a8a07d19f5aa24a35737144a346739673d9bd9a4",
+  "prompts": {},
+  "sessions": {
+    "s_1b6aa5f96623ae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1ce4b9a7-965d-4985-90cf-303c341b9a6f",
+        "model": "unknown"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    },
+    "s_b6d28002f7cca6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30163b75-cc15-420b-bde3-6afc476fe3a5",
+        "model": "unknown"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
