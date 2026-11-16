@@ -1,0 +1,22 @@
+CetCryptoToolkit/modules/certificatemanager/certificatemanager.cpp
+  h_3862d906f6c2ff 68-69,74,82,131-132,167-172,201-207,242,252,255-256,262-263,267-268,270-272,274-275,279,409,418-419,422-424,431-433,451-453,455-459,465,469,476,482-486,489-490,494,498-500,507-509,543
+CetCryptoToolkit/modules/certificatemanager/certificatemanager.h
+  h_3862d906f6c2ff 14-38,78
+CetCryptoToolkit/modules/certificatemanager/certificatemanager.ui
+  h_3862d906f6c2ff 10,17-79,229-230,232,234,236
+CetCryptoToolkit/modules/opensslhelper/opensslhelper.cpp
+  h_3862d906f6c2ff 312,412,571,752
+CetCryptoToolkit/modules/opensslhelper/opensslhelper.h
+  h_3862d906f6c2ff 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9c2723d3ffd153ffd983e1bd63ea940b458b8e28",
+  "prompts": {},
+  "humans": {
+    "h_3862d906f6c2ff": {
+      "author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
