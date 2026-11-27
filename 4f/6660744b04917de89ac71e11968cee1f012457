@@ -1,0 +1,76 @@
+docs/html/CetCryptoToolkit_架构设计.html
+  s_cb2654a27502eb::t_a64d5bb1863017 56
+docs/html/CHANGELOG.html
+  s_cb2654a27502eb::t_a64d5bb1863017 59-93
+docs/html/README.html
+  s_cb2654a27502eb::t_a64d5bb1863017 55
+docs/CetCryptoToolkit_架构设计.md
+  s_cb2654a27502eb::t_f4dba57452f6a3 4
+docs/html/CetCryptoToolkit_API参考.html
+  s_cb2654a27502eb::t_a64d5bb1863017 55,64-67,70,75,78-79,94,97,494
+docs/html/CetCryptoToolkit_维护者指南.html
+  s_cb2654a27502eb::t_a64d5bb1863017 55,189,191,193,195,197-198,203,224-225,235,238-239,243,546
+CLAUDE.md
+  s_cb2654a27502eb::t_b49a5ee4ef9643 184,190-191,204,206
+  s_cb2654a27502eb::t_d174b476fceb48 25-27
+  s_cb2654a27502eb::t_8efbb0cafef5a2 131-133,135,138,140,155,158-164,166,170-183,186-188,192-194,202
+  s_cb2654a27502eb::t_6723b8dbf6057a 195-201,207-208
+  s_cb2654a27502eb::t_7a1d5742672903 7
+  s_cb2654a27502eb::t_0468c68a19cfc7 134,136-137,139,141-145,147-154,156
+  s_cb2654a27502eb::t_e351e1e3c9481a 49
+  s_cb2654a27502eb::t_e4561eacc45739 76-77,79
+  s_cb2654a27502eb::t_f29ca28a6fdd6b 165,167
+  s_cb2654a27502eb::t_da8fd5386bd5d8 203,205
+  s_cb2654a27502eb::t_ebf327c5b98642 168-169
+  s_cb2654a27502eb::t_84f98b716b7726 55
+  s_cb2654a27502eb::t_89f2b48ea338fd 185
+  s_cb2654a27502eb::t_da838ed51205a4 146
+  s_cb2654a27502eb::t_833daf36205bb6 157
+  s_cb2654a27502eb::t_5d57e1cfc39d3a 189
+docs/CetCryptoToolkit_构建与运行指南.md
+  s_cb2654a27502eb::t_34133c4dcf9281 3
+README.md
+  s_cb2654a27502eb::t_1ec54c65048665 3
+CHANGELOG.md
+  s_cb2654a27502eb::t_dbeaf4b6919c3d 8-32
+docs/html/CetCryptoToolkit_构建与运行指南.html
+  s_cb2654a27502eb::t_a64d5bb1863017 55
+docs/doc_check.py
+  s_cb2654a27502eb::t_bfc4dc5c41d74f 152
+  s_cb2654a27502eb::t_9349fba655fab1 131
+  s_cb2654a27502eb::t_431dd3bf463cd5 171
+  s_cb2654a27502eb::t_dcb10f78934cf5 45-47
+  s_cb2654a27502eb::t_8a7cfac3b91737 116
+  s_cb2654a27502eb::t_adf2fca9150fc5 1-44,48-75,84-115,117-130,132-151,153-170,172-178,180-190,192-193,196-197,203-241
+  s_cb2654a27502eb::t_117bd066505dda 179
+  s_cb2654a27502eb::t_068ba5a5386d8f 191,194-195,198-202
+  s_cb2654a27502eb::t_04fc2b67b6145a 76-83
+docs/CetCryptoToolkit_维护者指南.md
+  s_cb2654a27502eb::t_aa2170b5b44f51 181,184-185,188
+  s_cb2654a27502eb::t_5c3d768ec5bfd3 130,133,135,137,139-140,145
+  s_cb2654a27502eb::t_f0753e7e99c7a7 169-170
+  s_cb2654a27502eb::t_426c43379de10a 471
+  s_cb2654a27502eb::t_66cd10e1ab8067 3
+docs/CetCryptoToolkit_API参考.md
+  s_cb2654a27502eb::t_cf3f1657314f35 44
+  s_cb2654a27502eb::t_6d9efb3fca4e0d 11-12,16,21,24-25
+  s_cb2654a27502eb::t_7ae84b798a2c21 3
+  s_cb2654a27502eb::t_08347acba29b56 41
+  s_cb2654a27502eb::t_f715021cb91306 443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4f6660744b04917de89ac71e11968cee1f012457",
+  "prompts": {},
+  "sessions": {
+    "s_cb2654a27502eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb702166-400f-424d-95f4-418a44ef78e2",
+        "model": "deepseek-v4-1-flash-260910"
+      },
+      "human_author": "cetxiyuan <zhengjianyu@yaxon.com>"
+    }
+  }
+}
