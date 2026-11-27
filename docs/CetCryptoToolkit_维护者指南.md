@@ -1,6 +1,6 @@
 # CetCryptoToolkit 维护者指南
 
-> 适用版本：CetCryptoToolkit v2.6.0
+> 适用版本：CetCryptoToolkit v2.7.0
 > 作者：CetXiyuan（璟·汐源忆醉）
 
 ---
@@ -127,22 +127,22 @@ Updated: 支持临时授权、停用/拒绝状态，拒绝后停止重试
 
 ### 3.1 修改版本号
 
-编辑 `version.h`：
+编辑 `version.h`（**版本真值唯一出处**）：
 
 ```cpp
-#define IS_RELEASE_VERSION      ( 0 )   /* 正式版=1，开发版=0（当前仓库为开发版） */
+#define IS_RELEASE_VERSION      ( 1 )   /* 正式版=1，开发版=0（当前仓库为正式版） */
 #define VER_MAJOR               2       /* 主版本号 */
-#define VER_MINOR               6       /* 次版本号 */
+#define VER_MINOR               7       /* 次版本号 */
 #define VER_MICRO               0       /* 小版本号 */
-#define RELEASE_DATE            "(3.0.18)(CXYQK5152.CCTK260.G832)"
+#define RELEASE_DATE            "(3.0.18)(CXYQK5152.CCTK270.GA32)"
 // CXYQK5152 = CetXiyuan QT Kernel 5.15.2
-// CCTK260 = CetCryptoToolkit v2.6.0
-// G832 = G(2026年-20) 8(8月) 32(24日=32-8)
+// CCTK270 = CetCryptoToolkit v2.7.0
+// GA32 = G(2026年) A(10月) 32(22日+10月)
 
 #define PATCH_PACKET            "8281"  // 开发版使用：月+日+序号
 ```
 
-发布正式版时改 `IS_RELEASE_VERSION` 为 `1`（当前仓库为 `0`，即 2.6.0.8281 补丁包开发态）；打补丁包则保持 `0`，仅递增 `PATCH_PACKET`。
+发布正式版时改 `IS_RELEASE_VERSION` 为 `1`（当前仓库为 `1`，即正式版 2.7.0）；打补丁包则保持 `0`，仅递增 `PATCH_PACKET`。
 
 ### 3.2 编译与打包
 
@@ -166,8 +166,8 @@ CetCryptoToolkit/CetCryptoToolkit-Patch/      # 补丁包
 
 ```
 #define MyAppName "CetCryptoToolkit"
-#define MyAppVersion "2.6.0.8281"     ; 与 version.h 保持一致
-#define MyVersionTip "Patch"          ; Release=正式版 / Patch=补丁包
+#define MyAppVersion "2.7.0"          ; 与 version.h 保持一致
+#define MyVersionTip "Release"        ; Release=正式版 / Patch=补丁包
 ```
 
 产物输出到 `CetCryptoToolkit-Setup/Output/`，命名为
@@ -178,14 +178,14 @@ CetCryptoToolkit/CetCryptoToolkit-Patch/      # 补丁包
 标签沿用仓库既有命名规范（**大写 V**，补丁包附 `PATCH_PACKET`）：
 
 ```bash
-git tag -a V2.6.0 -m "发布正式版 V2.6.0"
+git tag -a V2.7.0 -m "发布正式版 V2.7.0"
 git push gitee master
 git push github master
-git push gitee V2.6.0
-git push github V2.6.0
+git push gitee V2.7.0
+git push github V2.7.0
 ```
 
-> 补丁包标签形如 `V2.6.0.8281`。当前已有标签：`V2.5.0`、`V2.5.0.7152`、`V2.5.1`、`V2.6.0`、`V2.6.0.8281`。
+> 补丁包标签形如 `V2.6.0.8281`。当前已有标签：`V2.5.0`、`V2.5.0.7152`、`V2.5.1`、`V2.6.0`、`V2.6.0.8281`、`V2.7.0`。
 
 ---
 
@@ -468,7 +468,7 @@ m_toolPluginCtx(new CetToolPluginContext(HASH_CetProductWizard_DLL, this))
 
 // 构造函数体中调用
 m_toolPluginCtx->initFeatures(ui->logManagerMenu, ui->licenseMenu,
-    PRODUCT_NAME, CETCRYPTOTOOLKIT_VERSION, APP_NAME, APP_VERSION);
+    PRODUCT_NAME, tr(CETCRYPTOTOOLKIT_VERSION), APP_NAME, APP_VERSION);
 // 可选：传入 std::function<void(bool)> 回调处理激活结果
 ```
 

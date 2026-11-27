@@ -5,6 +5,31 @@
 
 ---
 
+## [2.7.0] - 2026-10-22
+
+### Added
+- 私钥口令保护
+
+### Changed
+- 远程授权状态轮询重构，宿主同步激活状态
+
+### Fixed
+- 许可码日志脱敏，仅保留前 8 字符
+- 许可码空哈希由"跳过校验"改为校验失败
+
+---
+
+## [2.6.0] - 2026-08-25
+
+### Changed
+- CetLicensePlugin 的 `runtimeEnvProbe` 支持指定 target 参数
+- 补丁包 2.6.0.8281：新增 `termAuthControlExpireDate` 支持到期日期
+
+### Fixed
+- CetProductWizard 加载失败时返回 `QPluginLoader` 详细错误，避免误报为缺少插件本身
+
+---
+
 ## [2.5.0] - 2026-07-09
 
 > 重大版本：许可 3.0 + CetToolPluginContext 重构

@@ -1,7 +1,7 @@
 # CetCryptoToolkit 架构设计
 
 > 作者：CetXiyuan（璟·汐源忆醉）
-> 版本：v2.6.0
+> 版本：v2.7.0
 > 平台：Windows，Qt 5.15.2 (MinGW, 32-bit)，OpenSSL 3.x
 
 ---

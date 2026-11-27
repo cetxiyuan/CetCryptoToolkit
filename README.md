@@ -1,6 +1,6 @@
 # CetCryptoToolkit
 
-> 作者：CetXiyuan（璟·汐源忆醉）| 版本：v2.5.0 | 平台：Windows | Qt 5.15.2 (MinGW, 32-bit) | OpenSSL 3.x
+> 作者：CetXiyuan（璟·汐源忆醉）| 版本：v2.7.0 | 平台：Windows | Qt 5.15.2 (MinGW, 32-bit) | OpenSSL 3.x
 
 CetCryptoToolkit 是一款面向开发者和安全工程师的**密码学工具箱**桌面应用程序，集成了 PKI 证书管理、非对称加密/签名、对称加密、国密算法（SM2/SM3/SM4）等常用密码学操作。
 

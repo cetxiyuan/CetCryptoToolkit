@@ -1,6 +1,6 @@
 # CetCryptoToolkit 构建与运行指南
 
-> 适用版本：CetCryptoToolkit v2.6.0
+> 适用版本：CetCryptoToolkit v2.7.0
 > 平台：Windows 7 / 10 / 11
 
 ---

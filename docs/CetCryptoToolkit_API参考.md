@@ -1,6 +1,6 @@
 # CetCryptoToolkit API 参考
 
-> 适用版本：CetCryptoToolkit v2.6.0
+> 适用版本：CetCryptoToolkit v2.7.0
 > 核心类：`OpenSSLHelper`
 > 文件：`modules/opensslhelper/opensslhelper.h/cpp`
 
@@ -8,19 +8,21 @@
 
 ## 1. 全局宏与常量（version.h）
 
+> ⚠️ **SSOT**：本节仅摘录宏结构；版本**真值唯一出处为 `version.h`**，下方数值随版本更新，请以 `version.h` 为准。
+
 ### 1.1 版本信息
 
 ```cpp
-#define IS_RELEASE_VERSION      ( 0 )   // 正式版=1，开发版=0（当前仓库为开发版）
+#define IS_RELEASE_VERSION      ( 1 )   // 正式版=1，开发版=0（当前仓库为正式版）
 #define APP_NAME                "CetCryptoToolkit"
 #define PRODUCT_ICON            "favorite.ico"
 
 #define VER_MAJOR               2       // 主版本号
-#define VER_MINOR               6       // 次版本号
+#define VER_MINOR               7       // 次版本号
 #define VER_MICRO               0       // 小版本号
 
-#define RELEASE_DATE            "(3.0.18)(CXYQK5152.CCTK260.G832)"
-// G832: G=2026年, 8=8月, 32=24日 (32-8=24), 即2026-08-24
+#define RELEASE_DATE            "(3.0.18)(CXYQK5152.CCTK270.GA32)"
+// GA32: G=2026年, A=10月, 32=22日+10月, 即2026-10-22
 
 #define PATCH_PACKET            "8281"  // 月+日+序号（开发版使用）
 #define COMPANY_NAME            "CetXiyuan"
@@ -36,10 +38,10 @@
 
 #if (IS_RELEASE_VERSION > 0)
 #define TIP_VERSION             RELEASE_DATE
-#define APP_VERSION             VERSION_STRING(VER_MAJOR, VER_MINOR, VER_MICRO)  // "2.6.0"
+#define APP_VERSION             VERSION_STRING(VER_MAJOR, VER_MINOR, VER_MICRO)  // "2.7.0"
 #else
 #define TIP_VERSION             RELEASE_DATE " Patch-" PATCH_PACKET
-#define APP_VERSION             VERSION_STRING(VER_MAJOR, VER_MINOR, VER_MICRO) "." PATCH_PACKET  // "2.6.0.8281"
+#define APP_VERSION             VERSION_STRING(VER_MAJOR, VER_MINOR, VER_MICRO) "." PATCH_PACKET  // "2.7.0.8281"
 #endif
 
 /* 文件/产品版本（app.rc 使用） */
@@ -438,7 +440,7 @@ private slots:
 | `m_openSSLHelper` | `OpenSSLHelper *const` | 密码学核心（外部传入） |
 | `m_rootCAKeyPair` / `m_subCAKeyPair` | `QPair<QSslKey,QSslKey>` | 根/二级 CA 密钥对 |
 | `m_rootCACert` / `m_subCACert` | `QSslCertificate` | 根/二级 CA 证书 |
-| 私有方法 `loadCA(cert, keyPair, dir, tier, caname)` | | 启动时从 dir-certs 加载已有 CA |
+| `loadCA()`（私有方法） | `void` | 启动时从 dir-certs 加载已有 CA |
 
 ---
 
